@@ -1,0 +1,14 @@
+PHARMACY BILL
+--------------------------------
+Customer Name: aisha
+Products:
+1. tissues - AED 40.00
+2. hand sanitisiers - AED 60.00
+--------------------------------
+Subtotal: AED 100.00
+Discount: AED 10.00
+VAT (5%): AED 4.50
+--------------------------------
+FINAL TOTAL: AED 94.50
+Thank you for shopping!
+--------------------------------
