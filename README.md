@@ -1,31 +1,34 @@
-# Pharmacy-Billing-System
 # Pharmacy Billing System
 
+**Student Name:** Suha Siraj  
+**PRN:** 26030323008
+
 ## Project Description
-This project is a Pharmacy Billing System developed using Python. It helps manage customer details, add pharmacy products, calculate bills, and save receipts.
+The Pharmacy Billing System is a Python project developed to help a pharmacy cashier manage customer orders, add products and generate bills.
 
 ## Features
-- Enter customer details
-- Add products to the bill
-- Validate product names and prices
-- Calculate subtotal, discount, and VAT
-- Save and retrieve receipts
-- User-friendly Gradio interface
+- Start a customer order
+- Add products and prices
+- Validate customer and product details
+- Calculate subtotal, discount and VAT
+- Apply a 10% discount for bills of AED 100 or above
+- Generate a pharmacy receipt
+- Save and open previous receipts
 
 ## Technologies Used
 - Python
 - Gradio
 - Google Colab
-- JSON
+
+## File Storage
+Receipts are stored in `pharmacy_receipts.txt`. The program uses `save_receipt()` to save receipts and `open_receipts()` to view saved receipts.
 
 ## How to Run
-1. Open the Python notebook in Google Colab.
-2. Install the required libraries.
-3. Run the notebook cells.
-4. Open the Gradio interface and enter the details.
+1. Open the `.ipynb` notebook in Google Colab.
+2. Run the code cells in order.
+3. Open the Gradio interface.
+4. Enter customer and product details.
+5. Generate and save the receipt.
 
-## Data Storage
-Receipt details are saved in a JSON file.
-
-## Project
-Developed as part of Introduction to Python Programming.
+## Project Course
+Introduction to Python Programming
